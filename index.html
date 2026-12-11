@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f1e7">
+    <meta name="description" content="Alimentos artesanales, naturales y sustentables hechos en Chile.">
+    <title>Raíz Viva | Hecho con calma, hecho en Chile</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="./js/productos.js" defer></script>
+    <script src="./js/app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Raíz Viva, inicio">
+        <span class="brand-mark" aria-hidden="true">rv</span>
+        <span>raíz viva</span>
+      </a>
+      <a class="button button-small header-order" data-whatsapp-link href="https://wa.me/569XXXXXXXX" target="_blank" rel="noopener noreferrer">
+        Escríbenos <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✳</span> Hecho en Chile, con ingredientes de verdad</p>
+          <h1 id="hero-title">Lo natural<br>se comparte.</h1>
+          <p class="hero-description">Mermeladas, fermentos y bebidas artesanales para disfrutar lo simple, rico y hecho con cariño.</p>
+          <a class="button" href="#catalogo">Conoce nuestros productos <span aria-hidden="true">↓</span></a>
+          <p class="hero-note">Pequeños lotes · Ingredientes honestos · Hecho con calma</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="leaf leaf-one"></div>
+          <div class="leaf leaf-two"></div>
+          <div class="hero-jar">
+            <div class="jar-lid"></div>
+            <div class="jar-neck"></div>
+            <div class="jar-body"><span>hecho<br>en casa</span></div>
+            <div class="jar-shadow"></div>
+          </div>
+          <span class="hero-stamp">natural<br>y local</span>
+        </div>
+      </section>
+
+      <section class="catalog section-wrap" id="catalogo" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">De nuestra cocina a tu mesa</p>
+            <h2 id="catalog-title">Hecho en pequeños lotes</h2>
+          </div>
+          <p class="section-intro">Sabores honestos, ingredientes simples y todo el cariño de lo artesanal.</p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filtrar productos por categoría">
+          <button class="filter-button is-active" type="button" data-category="todos" aria-pressed="true">Todos</button>
+          <button class="filter-button" type="button" data-category="mermeladas" aria-pressed="false">Mermeladas</button>
+          <button class="filter-button" type="button" data-category="chucrut" aria-pressed="false">Chucrut</button>
+          <button class="filter-button" type="button" data-category="bebidas" aria-pressed="false">Bebidas</button>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-message" id="empty-message" hidden>No hay productos en esta categoría por ahora.</p>
+      </section>
+
+      <section class="how-to section-wrap" aria-labelledby="how-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Fácil y directo</p>
+            <h2 id="how-title">¿Cómo comprar?</h2>
+          </div>
+          <p class="section-intro">Del antojo a tu mesa en tres pasos.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-number">01</span>
+            <h3>Elige lo que te gusta</h3>
+            <p>Revisa el catálogo y escríbenos por WhatsApp con tus productos favoritos.</p>
+          </li>
+          <li class="step">
+            <span class="step-number">02</span>
+            <h3>Coordinamos contigo</h3>
+            <p>Confirmamos stock y acordamos juntos la mejor forma de entrega.</p>
+          </li>
+          <li class="step">
+            <span class="step-number">03</span>
+            <h3>Disfruta lo natural</h3>
+            <p>Pagas por transferencia bancaria y preparamos tu pedido con cariño.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="closing-banner" aria-labelledby="closing-title">
+        <p class="eyebrow">Un poquito más natural</p>
+        <h2 id="closing-title">Algo rico siempre<br>se puede compartir.</h2>
+        <a class="button button-light" data-whatsapp-link href="https://wa.me/569XXXXXXXX" target="_blank" rel="noopener noreferrer">
+          Hablemos por WhatsApp <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="./">
+          <span class="brand-mark" aria-hidden="true">rv</span>
+          <span>raíz viva</span>
+        </a>
+        <p>Hecho con calma, hecho en Chile.</p>
+      </div>
+      <div class="footer-detail">
+        <h2>Despachos</h2>
+        <p>Talagante y Santiago</p>
+      </div>
+      <div class="footer-detail">
+        <h2>Horario</h2>
+        <p>Lunes a sábado · 10:00 a 18:00</p>
+      </div>
+      <div class="footer-links">
+        <a data-whatsapp-link href="https://wa.me/569XXXXXXXX" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/tuusuario" target="_blank" rel="noopener noreferrer">@tuusuario <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="copyright">© <span id="current-year"></span> Raíz Viva · Hecho con cariño en Chile</p>
+    </footer>
+
+    <noscript>Activa JavaScript para ver el catálogo de productos.</noscript>
+  </body>
+</html>

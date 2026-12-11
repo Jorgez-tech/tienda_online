@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title description">
+  <title id="title">Ilustración referencial de un producto artesanal</title>
+  <desc id="description">Un frasco artesanal y hojas sobre un fondo color crema.</desc>
+  <rect width="640" height="440" fill="#e7e5d7"/>
+  <circle cx="320" cy="190" r="143" fill="#d6aa73"/>
+  <path d="M92 356c54-100 91-116 144-128-7 54-41 104-144 128Z" fill="#65704b"/>
+  <path d="M548 332c-44-78-76-96-119-105 9 44 38 84 119 105Z" fill="#7b8059"/>
+  <path d="M151 373c39-62 78-96 132-135M492 353c-25-49-54-82-91-111" fill="none" stroke="#414b35" stroke-linecap="round" stroke-width="8"/>
+  <g transform="translate(238 112)">
+    <path d="M42 20h80v39H42z" fill="#858260" stroke="#68694e" stroke-width="5"/>
+    <path d="M48 58h68v24H48z" fill="#e5d7bd" stroke="#c9b99b" stroke-width="5"/>
+    <path d="M30 81c0-14 11-25 25-25h54c14 0 25 11 25 25v140c0 20-16 36-36 36H66c-20 0-36-16-36-36V81Z" fill="#b86f4a" stroke="#9a5a3c" stroke-width="6"/>
+    <rect x="44" y="115" width="76" height="80" rx="35" fill="#f5f1e7"/>
+    <text x="82" y="151" fill="#414b35" font-family="Georgia,serif" font-size="17" text-anchor="middle">hecho</text>
+    <text x="82" y="174" fill="#414b35" font-family="Georgia,serif" font-size="17" text-anchor="middle">en casa</text>
+  </g>
+  <text x="320" y="410" fill="#414b35" font-family="Arial,sans-serif" font-size="16" letter-spacing="3" text-anchor="middle">ARTESANAL · NATURAL · LOCAL</text>
+</svg>
